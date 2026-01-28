@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mundo de las Mariposas</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+
+    body{
+      background: linear-gradient(180deg,#e0c3fc,#8ec5fc);
+      min-height:100vh;
+      padding:30px 15px;
+    }
+
+    /* CONTENEDOR */
+    .contenedor{
+      max-width:1200px;
+      margin:auto;
+      background:#ffffff;
+      border-radius:25px;
+      padding:40px 30px 50px;
+      box-shadow:0 20px 40px rgba(0,0,0,0.2);
+      animation: aparecer 1.2s ease;
+      position:relative;
+    }
+
+    @keyframes aparecer{
+      from{opacity:0;transform:translateY(40px)}
+      to{opacity:1;transform:translateY(0)}
+    }
+
+    /* TITULO */
+    h1{
+      text-align:center;
+      color:#5a189a;
+      font-size:3rem;
+      margin-bottom:10px;
+    }
+
+    .subtitulo{
+      text-align:center;
+      color:#555;
+      font-size:1.1rem;
+      margin-bottom:35px;
+    }
+
+    /* INFO */
+    .info{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+      margin-bottom:50px;
+    }
+
+    .box{
+      background:#f7f2ff;
+      padding:25px;
+      border-radius:20px;
+      text-align:center;
+      box-shadow:0 10px 20px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .box:hover{
+      transform:translateY(-8px);
+    }
+
+    .box h3{
+      color:#7b2cbf;
+      margin-bottom:10px;
+    }
+
+    /* GALERIA */
+    .galeria-titulo{
+      text-align:center;
+      font-size:2.2rem;
+      color:#5a189a;
+      margin-bottom:20px;
+    }
+
+    .galeria{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+      gap:20px;
+      margin-bottom:40px;
+    }
+
+    .card{
+      background:#ffffff;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 10px 25px rgba(0,0,0,0.15);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card img{
+      width:100%;
+      height:210px;
+      object-fit:cover;
+    }
+
+    .card p{
+      padding:15px;
+      text-align:center;
+      font-weight:600;
+      color:#7b2cbf;
+    }
+
+    /* BOTON */
+    .boton-volver{
+      display:flex;
+      justify-content:center;
+      margin-top:10px;
+    }
+
+    .btn{
+      padding:15px 40px;
+      border-radius:30px;
+      text-decoration:none;
+      font-weight:600;
+      color:white;
+      background:linear-gradient(45deg,#7209b7,#b5179e);
+      box-shadow:0 10px 25px rgba(0,0,0,0.3);
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      transform:translateY(-5px);
+      box-shadow:0 15px 35px rgba(0,0,0,0.5);
+    }
+
+    /* MARIPOSAS DECORATIVAS */
+    .butterfly{
+      position:absolute;
+      font-size:2.5rem;
+      animation:volar 6s infinite ease-in-out;
+    }
+
+    .b1{top:20px;left:20px}
+    .b2{bottom:30px;right:40px;animation-delay:2s}
+
+    @keyframes volar{
+      0%{transform:translateY(0)}
+      50%{transform:translateY(-20px)}
+      100%{transform:translateY(0)}
+    }
+
+  </style>
+</head>
+<body>
+
+<div class="contenedor">
+
+  <div class="butterfly b1">🦋</div>
+  <div class="butterfly b2">🦋</div>
+
+  <h1>🦋 Mundo de las Mariposas</h1>
+  <p class="subtitulo">Descubre la belleza, magia y transformación de las mariposas</p>
+
+  <!-- SECCION INFORMATIVA -->
+  <div class="info">
+    <div class="box">
+      <h3>Transformación</h3>
+      <p>Las mariposas simbolizan el cambio y el crecimiento personal.</p>
+    </div>
+
+    <div class="box">
+      <h3>Colores</h3>
+      <p>Sus alas muestran una variedad impresionante de tonos naturales.</p>
+    </div>
+
+    <div class="box">
+      <h3>Libertad</h3>
+      <p>Representan la libertad y la conexión con la naturaleza.</p>
+    </div>
+  </div>
+
+  <!-- GALERIA -->
+  <h2 class="galeria-titulo">Galería de Mariposas</h2>
+
+  <div class="galeria">
+
+    <div class="card">
+      <img src="C:\Users\User\Desktop\mariposas\fotos\azul.jpg" alt="Mariposa">
+      <p>Mariposa Azul</p>
+    </div>
+
+    <div class="card">
+      <img src="C:\Users\User\Desktop\mariposas\fotos\monarca.jpg" alt="Mariposa">
+      <p>Mariposa Monarca</p>
+    </div>
+
+    <div class="card">
+      <img src="C:\Users\User\Desktop\mariposas\fotos\tropical.jpg" alt="Mariposa">
+      <p>Mariposa Tropical</p>
+    </div>
+
+    <div class="card">
+      <img src="C:\Users\User\Desktop\mariposas\fotos\colorida.jpg" alt="Mariposa">
+      <p>Mariposa Colorida</p>
+    </div>
+
+  </div>
+
+  <!-- BOTON SOLO PARA VOLVER A TU BIENVENIDA -->
+  <div class="boton-volver">
+    <a href="index.html" class="btn">Volver a la Página Principal</a>
+  </div>
+
+</div>
+
+</body>
+</html>
